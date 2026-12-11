@@ -12,7 +12,7 @@ void main (){
     sum+=numbers[i];
 
   }
-  print(" Sum =$sum");*/
+ print(" Sum Of Elements =$sum");*/
 
   //Task 3:  Count Even Numbers
  /* List<int> numbers = [3, 8, 12, 7, 5, 10, 15, 20];
@@ -32,7 +32,7 @@ void main (){
       largets=numbers[i];
     }
   }
-  print("Largets Number : $largets");*/
+  print("Largets Number Of The List : $largets");*/
 
   // task 5:Create a New List
  /* List<int> numbers = [-5, 10, -3, 20, 0, 15, -8];
@@ -42,7 +42,7 @@ void main (){
      newList.add(numbers[i]);
    }
  }
- print(newList);*/
+print("New List:$newList");*/
 
   //Task 6: Search for a Number
   List<int> numbers = [10, 25, 30, 10, 45, 10, 50];
